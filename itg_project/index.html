@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style1.css">
+    <title>Модный Мир</title>
+</head>
+<body>
+    <script src="app1.js"></script>
+<!--шапулька-->
+<header>
+    <div>
+        <h1>Модный Мир</h1>
+        <p>Новости, тренды и вдохновение в мире моды</p>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="index2.html">Образы</a></li>
+            <li><a href="index3.html">Тренды</a></li>
+            <li><a href="index4.html">Личный тест</a></li>
+        </ul>
+    </nav>
+    
+</header>
+
+<!-- гл.страница -->
+<div class="content">
+    <section>
+        <h2 class="section-title">Добро пожаловать в мир моды!</h2>
+        <p>Здесь вы найдете самые свежие тренды, советы по стилю, а также образы знаменитостей на красных дорожках. Так как мода не долговечна, сайт будет регулярно обновляться. Оставайтесь, и Вы полюбите моду!</p>
+    </section>
+
+    <section class="fashion-section">
+        <img src="fashion_one.png" alt="Мода" class="fashion-image">
+        <div class="fashion-content">
+            <h2>Что же такое мода?</h2>
+            <p>Это временная тенденция в области одежды, обуви, аксессуаров и других товаров, 
+                которая становится популярной в определенный период времени. Это динамичное явление, 
+                постоянно меняющееся и оказывающее влияние на то, как люди одеваются и выглядят. 
+                Мода — это не просто одежда. Это искусство самовыражения, которое каждый человек 
+                может интерпретировать по-своему. </p>
+        </div>
+    </section>
+
+<!--формка-->
+<form action="/trends" method="post">
+    <h2>Поучаствуйте в создании сайта!</h2>
+    <div class="form-group">
+        <label for="trendName">Название тренда</label>
+        <input type="text" 
+               id="trendName" 
+               name="trendName" 
+               placeholder="Введите название тренда" 
+               required>
+    </div>
+
+    <div class="form-group">
+        <label for="trendDescription">Описание тренда</label>
+        <textarea id="trendDescription" 
+                  name="trendDescription" 
+                  rows="5" 
+                  placeholder="Расскажите о вашем тренде" 
+                  required></textarea>
+    </div>
+
+    <div class="form-group">
+        <button type="submit">Отправить тренд</button>
+    </div>
+
+    <div id="message" class="message"></div>
+<div class="submission-history">
+    <h3>История отправок</h3>
+    <ul id="history-list">
+    </ul>
+</div>
+
+</form>
+
+    <!-- галерея -->
+
+    <section class="gallery">
+        <h2 class="section-title">Fashion — gallery</h2>
+        <div>
+            <img src="gallery1.jpg" alt="п">
+            <img src="gallery2.jpg" alt="в">
+            <img src="gallery3.jpg" alt="т">
+            <img src="gallery4.jpg" alt="ч">
+            <img src="gallery5.jpg" alt="п">
+            <img src="gallery6.jpg" alt="ш">
+        </div>
+    </section>
+
+    <section class="fashion-section">
+        <div class="fashion-content">
+            <h2>Что такое тренды?</h2>
+            <p>Это результат работы целого механизма индустрии моды, где все элементы тесно взаимосвязаны. 
+                Даже если вам кажется, что вы не следуете трендам, на самом деле ваш выбор одежды - это тоже 
+                результат влияния модной индустрии. </p>
+        </div>
+        <img src="fashion_two.png" alt="Мода" class="fashion-image">
+    </section>
+</div>
+
+<!-- подвал -->
+<footer class="footer">
+    <p> 2025 Модный Мир. Солодовникова Анна</p>
+</footer>
+
+</body>
+</html>
